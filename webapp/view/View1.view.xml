@@ -25,4 +25,7 @@
 	</IconTabHeader>
 
 	<!-- Pushing to new branch restoringBranchTest -->
+
+	<!-- This is restored branch  -->
+	<Text text="restore branch"></Text>
 </mvc:View>
