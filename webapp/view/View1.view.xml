@@ -7,4 +7,8 @@
 	<Text text="Login Feature"></Text>
 
 	<!-- This is a login feature  -->
+
+
+	<!-- Login Feature 2  -->
+	<Text text="Login Feature 2"></Text>
 </mvc:View>
