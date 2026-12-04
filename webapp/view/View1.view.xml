@@ -3,8 +3,6 @@
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
     xmlns:tnt="sap.tnt">
-	<Text text="Version  6.0"/>
-    <Text text="Version 6.0" />
-
-    <!-- Some changes in 6.0  -->
+	<Text text="Version  6.2"/>
+	<Text text="Version  6.2"/>
 </mvc:View>
