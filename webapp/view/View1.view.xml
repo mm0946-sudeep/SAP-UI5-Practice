@@ -3,7 +3,9 @@
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
     xmlns:tnt="sap.tnt">
-	<Text text="Version  5.1"/>
+	<Text text="Version  5.2"/>
+	<Text text="Version  5.2"/>
+	<Text text="Version  5.2"/>
     <IconTabHeader mode="Inline">
 		<items>
 			<IconTabFilter key="info" text="Info" />
