@@ -6,6 +6,7 @@
     
 
 	<Text text="Main branch 1"></Text>
+	<Text text="Main branch 2"></Text>
 
     xmlns:tnt="sap.tnt"
 	xmlns:l="sap.ui.layout">
