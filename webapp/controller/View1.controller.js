@@ -63,9 +63,9 @@ sap.ui.define([
 		},
 
 		onInit: function() {
-			Device.media.attachHandler(this._handleMediaChange, this);
+			// Device.media.attachHandler(this._handleMediaChange, this);
 
-			this._handleMediaChange();
+			// this._handleMediaChange();
 		},
 
 		onExit: function() {
