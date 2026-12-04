@@ -7,4 +7,6 @@
 
     <!-- This is new line feature  -->
     <Text text="Feature added"></Text>
+
+    <Text text="Feature 2"></Text>
 </mvc:View>
