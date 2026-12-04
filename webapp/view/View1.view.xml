@@ -4,6 +4,11 @@
     xmlns:core="sap.ui.core"
     xmlns:tnt="sap.tnt"
 	xmlns:l="sap.ui.layout">
+
+    <!-- This is new line feature  -->
+    <Text text="Feature added"></Text>
+
+
     <Panel width="auto" class="sapUiResponsiveMargin" accessibleRole="Region">
 		<headerToolbar>
 			<OverflowToolbar>
