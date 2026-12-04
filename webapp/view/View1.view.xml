@@ -3,13 +3,7 @@
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
     xmlns:tnt="sap.tnt">
-	<Text text="Version  4.2"/>
-    <IconTabHeader mode="Inline">
-		<items>
-			<IconTabFilter key="info" text="Info" />
-			<IconTabFilter key="attachments" text="Attachments" count="3" />
-			<IconTabFilter key="notes" text="Notes" count="12" />
-			
-		</items>
-	</IconTabHeader>
+	<Text text="Version  4.0"/>
+
+	<Title text="version 4.0 restored"></Title>
 </mvc:View>
