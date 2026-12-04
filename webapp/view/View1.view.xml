@@ -7,4 +7,11 @@
 
 	<Text text="Main branch 1"></Text>
 
+    xmlns:tnt="sap.tnt"
+	xmlns:l="sap.ui.layout">
+
+    <!-- This is new line feature  -->
+    <Text text="Feature added"></Text>
+
+    <Text text="Feature 2"></Text>
 </mvc:View>
